@@ -1,0 +1,4 @@
+to run the GUI
+        python .\emotion_recognition_gui.py
+
+        
